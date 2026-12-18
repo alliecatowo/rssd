@@ -1,5 +1,11 @@
 # rssd
 
+[![CI](https://github.com/alliecatowo/rssd/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/rssd/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/alliecatowo/rssd)](https://github.com/alliecatowo/rssd/releases)
+[![PyPI](https://img.shields.io/pypi/v/rssd-fs)](https://pypi.org/project/rssd-fs/)
+[![Homebrew](https://img.shields.io/badge/homebrew-alliecatowo%2Ftap-orange)](https://github.com/alliecatowo/homebrew-tap)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 A file-based RSS daemon. It watches a folder of XML subscription files, polls
 those feeds, and materialises every entry as an individual XML file in a
 per-feed folder.
@@ -245,3 +251,7 @@ chosen to cover the awkward cases: rich Atom with `xml:base`, RSS with
 sends no cache validators at all.
 
 `SPEC.md` is the full specification.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
